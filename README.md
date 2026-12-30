@@ -43,29 +43,3 @@ B.Tech Computer Science & Engineering
 **Edition:** Rose Pink + Lavender
 
 ## 🌷 A Glimpse of Lafzon Ka Safar
-
-### 🏠 Home Page
-![Home Page](screenshots/home.png)
-
-### 📖 Poetry Chapters
-![Chapters](screenshots/chapters.png)
-
-### ✍️ Writing Studio
-![Writing Studio](screenshots/writing-studio.png)
-
-### 💖 My Favourites
-![Favourites](screenshots/favourites.png)
-
-### 🎨 Shayari Designer
-![Shayari Designer](screenshots/shayari-designer.png)
-### 🔍 Search Shayari
-![Search Shayari](screenshots/search-shayari.png)
-
-### 📚 Personal Collection
-![Personal Collection](screenshots/personal-collection.png)
-
-### ⚙️ Settings
-![Settings](screenshots/settings.png)
-
-### 🌈 Mood Picker
-![Mood Picker](screenshots/mood-picker.png)
