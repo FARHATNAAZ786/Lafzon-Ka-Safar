@@ -1,0 +1,896 @@
+{
+    "app_name": "Lafzon Ka Safar",
+    "version": "7.0",
+    "developer": "Farhat Naaz",
+    "description": "Approved poetry collection for Lafzon Ka Safar.",
+    "total_chapters": 15,
+    "total_shayari": 150,
+    "author_note": "The included entries are assistant-drafted shayari approved by the user. Any future user-authored shayari should be labelled separately.",
+    "chapters": [
+        {
+            "id": 1,
+            "title": "Main Kaun Hoon?",
+            "emoji": "🪞",
+            "subtitle": "Who am I? Identity, self-discovery and inner thoughts.",
+            "author": "Assistant-drafted",
+            "shayari": [
+                {
+                    "id": 1,
+                    "title": "Ek Sawaal",
+                    "text": "Kabhi khud se poochhti hoon, aakhir main kaun hoon,\nDuniya ki nazron mein ya apne khwaabon mein hoon?\nHar roz ek naya chehra pehchaan leti hoon,\nPar apne hi wajood se ab tak anjaan hoon."
+                },
+                {
+                    "id": 2,
+                    "title": "Khud Ki Talaash",
+                    "text": "Kabhi bheed mein, kabhi tanhaai mein khud ko dhoondhti hoon,\nApni hi sochon ke dariya mein roz doobti hoon.\nLog kehte hain mujhe achhi tarah jaante hain,\nPar main toh aaj bhi khud ko samajhne ki koshish karti hoon."
+                },
+                {
+                    "id": 3,
+                    "title": "Ek Anjaan Pehchaan",
+                    "text": "Kabhi khud ko sawaalon mein uljha paati hoon,\nKabhi khamoshi mein apni awaaz sunaati hoon.\nDuniya ke liye shayad ek aam si kahani hoon,\nPar apni nazron mein abhi ek anjaan pehchaan hoon."
+                },
+                {
+                    "id": 4,
+                    "title": "Chehre Ke Peechhe",
+                    "text": "Honthon pe muskaan, aankhon mein sawaal rakhti hoon,\nHar mehfil mein apna ek alag khayaal rakhti hoon.\nLog bas chehra dekh kar faisla kar lete hain,\nMain apne andar ek poora jahaan rakhti hoon."
+                },
+                {
+                    "id": 5,
+                    "title": "Meri Khamoshi",
+                    "text": "Meri khamoshi ko meri kamzori mat samajhna,\nHar baat ka jawaab lafzon mein zaroori nahi hota.\nKuchh ehsaas dil mein hi reh jaate hain,\nHar raaz ko duniya ke saamne kholna zaroori nahi hota."
+                },
+                {
+                    "id": 6,
+                    "title": "Ek Nayi Main",
+                    "text": "Har guzarte din ke saath kuchh seekh rahi hoon,\nApni hi kahani ko naye rang de rahi hoon.\nKal jo thi, aaj usse thodi alag hoon,\nMain khud ko har roz naye sire se likh rahi hoon."
+                },
+                {
+                    "id": 7,
+                    "title": "Meri Apni Duniya",
+                    "text": "Meri sochon ka ek alag jahaan hai,\nKuchh khwaab hain, kuchh armaan hain.\nDuniya samjhe ya na samjhe mujhe,\nMere andar meri apni ek pehchaan hai."
+                },
+                {
+                    "id": 8,
+                    "title": "Ankahe Alfaaz",
+                    "text": "Kuchh baatein hain jo keh nahi paati hoon,\nKuchh khwaab hain jo likh nahi paati hoon.\nLafzon mein bayaan karna aasaan nahi har ehsaas,\nIsliye aksar khud se hi baatein kar jaati hoon."
+                },
+                {
+                    "id": 9,
+                    "title": "Khud Se Ek Waada",
+                    "text": "Ab khud ko kisi se kam nahi samajhna hai,\nApne khwaabon ko yunhi nahi khona hai.\nRaaste mushkil hon toh bhi chalte rehna hai,\nMujhe apni nazron mein ek din behtar hona hai."
+                },
+                {
+                    "id": 10,
+                    "title": "Main Ek Kahani Hoon",
+                    "text": "Na kisi ki parchai, na kisi ki nishaani hoon,\nMain apne khwaabon ki khud hi zubaani hoon.\nAbhi toh kai panne likhne baaki hain mujh mein,\nMain khud apni zindagi ki ek adhuri kahani hoon."
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "Meri Pehchaan",
+            "emoji": "🦋",
+            "subtitle": "My identity, my own world.",
+            "author": "Assistant-drafted",
+            "shayari": [
+                {
+                    "id": 1,
+                    "title": "Meri Pehchaan",
+                    "text": "Mujhe kisi aur ke naam se jaana nahi hai,\nKisi ki parchhai bankar jeena nahi hai.\nJo pehchaan mere khwaabon mein basi hai,\nMujhe ek din wahi haqeeqat mein paani hai."
+                },
+                {
+                    "id": 2,
+                    "title": "Main Alag Hoon",
+                    "text": "Meri soch ka andaaz zara alag hai,\nMere iraadon mein ek apni si chamak hai.\nMain bheed ke saath chalna nahi chahti,\nMujhe apne raaste banane ki talab hai."
+                },
+                {
+                    "id": 3,
+                    "title": "Naam Se Aage",
+                    "text": "Sirf naam se meri kahani mukammal nahi,\nMere andar chhupe khwaab abhi kam nahi.\nPehchaan toh tab banegi meri,\nJab meri mehnat kahegi ki main aam nahi."
+                },
+                {
+                    "id": 4,
+                    "title": "Mere Usool",
+                    "text": "Main har kisi ko khush karne nahi aayi,\nApni sachchai ko chhupane nahi aayi.\nKuchh usool hain jo mere saath chalenge,\nMain unhe duniya ke liye badalne nahi aayi."
+                },
+                {
+                    "id": 5,
+                    "title": "Apni Jagah",
+                    "text": "Mujhe kisi ki jagah leni nahi hai,\nApni jagah khud banani hai.\nLog kya sochenge, ye sochkar nahi,\nMujhe apni kahani khud likhni hai."
+                },
+                {
+                    "id": 6,
+                    "title": "Meri Soch",
+                    "text": "Mere khayaal meri pehchaan hain,\nMere sawaal meri udaan hain.\nMain har baat ko maan loon zaroori nahi,\nMeri apni soch bhi meri shaan hai."
+                },
+                {
+                    "id": 7,
+                    "title": "Khud Par Yakeen",
+                    "text": "Raaste mushkil hon toh hone do,\nMere iraadon ko zara aur mazboot hone do.\nAbhi duniya ne jaana hi kya hai mujhe,\nMujhe pehle apne aap par yakeen hone do."
+                },
+                {
+                    "id": 8,
+                    "title": "Main Kisi Se Kam Nahi",
+                    "text": "Na muqabla kisi se, na shikayat kisi se,\nMujhe bas behtar banna hai apne kal se.\nMeri manzil ka faisla main khud karungi,\nMeri pehchaan banegi mere apne amal se."
+                },
+                {
+                    "id": 9,
+                    "title": "Andar Ki Duniya",
+                    "text": "Mere andar bhi ek jahaan rehta hai,\nJahan har khwaab ek armaan rehta hai.\nDuniya ko shayad dikhta ho mera chehra,\nPar meri asli pehchaan mera imaan rehta hai."
+                },
+                {
+                    "id": 10,
+                    "title": "Ek Din",
+                    "text": "Ek din meri khamoshi bhi bayaan hogi,\nMeri mehnat meri pehchaan hogi.\nAaj jo sawaal hain mere wajood par,\nKal unhi sawaalon ka main jawaab hogi."
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "title": "Ek Khwaab… Ek Umeed",
+            "emoji": "✨",
+            "subtitle": "Dreams, effort, struggle and goals.",
+            "author": "Assistant-drafted",
+            "shayari": [
+                {
+                    "id": 1,
+                    "title": "Ek Khwaab",
+                    "text": "Ek khwaab hai jo aankhon mein basa rakha hai,\nMaine khud ko ek manzil se jod rakha hai.\nAbhi raaste chahe kitne bhi anjaan hon,\nDil ne us khwaab se rishta bana rakha hai."
+                },
+                {
+                    "id": 2,
+                    "title": "Manzil Ka Intezaar",
+                    "text": "Mujhe manzil ki jaldi nahi, safar ka yakeen hai,\nHar mushkil ke baad ek naya din haseen hai.\nAaj jo raasta meri himmat aazma raha hai,\nKal wahi meri kahani ka sabse khoobsurat hissa hoga."
+                },
+                {
+                    "id": 3,
+                    "title": "Haar Nahi Maanungi",
+                    "text": "Kuchh khwaab aasaan nahi, ye jaanti hoon,\nHar mod par imtihaan hai, ye maanti hoon.\nMagar ek baat khud se keh rakhi hai,\nKoshish karna nahi chhodungi, chahe waqt lage."
+                },
+                {
+                    "id": 4,
+                    "title": "Mere Sapnon Ka Shehar",
+                    "text": "Mere sapnon ka ek chhota sa jahaan hai,\nJahan meri mehnat hi meri pehchaan hai.\nAbhi faasla hai mere aur manzil ke darmiyaan,\nMagar umeed ka diya abhi bhi roshan hai."
+                },
+                {
+                    "id": 5,
+                    "title": "Waqt Se Ek Waada",
+                    "text": "Aye waqt, zara meri mehnat ka gawaah rehna,\nMere khwaabon ke safar mein mere saath rehna.\nAaj jo khud ko saabit karne nikli hoon,\nKal meri kahani mein meri koshish ka zikr rehna."
+                },
+                {
+                    "id": 6,
+                    "title": "Umeed Ka Diya",
+                    "text": "Jab raaston par dhundh si chha jaati hai,\nJab manzil bhi nazar nahi aati hai,\nTab ek umeed dil mein keh jaati hai,\nAbhi kahani khatam nahi hui, ek subah aur aati hai."
+                },
+                {
+                    "id": 7,
+                    "title": "Khud Se Jung",
+                    "text": "Sabse badi jung khud se hoti hai,\nKabhi himmat kam, kabhi soch badi hoti hai.\nJo apne darr se aage badhna seekh le,\nUske liye har mushkil ek nayi seedhi hoti hai."
+                },
+                {
+                    "id": 8,
+                    "title": "Mera Kal",
+                    "text": "Aaj ki mehnat ko kal se jod rahi hoon,\nApne har adhoore khwaab ko mod rahi hoon.\nJo zindagi sochi hai apne liye,\nUski buniyad aaj khud hi jod rahi hoon."
+                },
+                {
+                    "id": 9,
+                    "title": "Ek Din Zaroor",
+                    "text": "Ek din ye raaste bhi aasaan lagenge,\nMere sabr ke pal bhi meherbaan lagenge.\nJo aaj khwaab bankar aankhon mein hain,\nKal woh mere jeene ki wajah banenge."
+                },
+                {
+                    "id": 10,
+                    "title": "Abhi Safar Baaki Hai",
+                    "text": "Na thaki hoon, na ruki hoon, bas safar mein hoon,\nApni hi likhi hui ek nayi nazar mein hoon.\nManzil mile ya kuchh aur seekhne ko mile,\nMain apne khwaab ke safar mein abhi bhi hoon."
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "title": "Diploma: Ek Haseen Daur",
+            "emoji": "🎓",
+            "subtitle": "Diploma college days, friends, classroom, teachers and memories.",
+            "author": "Assistant-drafted",
+            "shayari": [
+                {
+                    "id": 1,
+                    "title": "Woh Diploma Wale Din",
+                    "text": "Kuchh saal pehle ek naya safar shuru kiya tha,\nAnjaan se chehron ko apna banana seekha tha.\nPata hi nahi chala kab waqt guzar gaya,\nEk college ne yaadon ka poora jahaan de diya tha."
+                },
+                {
+                    "id": 2,
+                    "title": "Classroom Ki Yaadein",
+                    "text": "Woh classroom, woh benches aur woh kitaabein,\nKabhi lectures, kabhi doston ki shararatein.\nAaj sab kuchh yaad bankar reh gaya hai,\nWahi roz ke din ab khaas ban gaye hain."
+                },
+                {
+                    "id": 3,
+                    "title": "Dost Jo Yaad Rahenge",
+                    "text": "Kuchh log mile jo safar ka hissa ban gaye,\nKuchh anjaan chehre khaas kissa ban gaye.\nWaqt ne sabko alag raaston par kar diya,\nMagar kuchh dost dil ki yaadon mein reh gaye."
+                },
+                {
+                    "id": 4,
+                    "title": "Meri Mehnat, Meri Pehchaan",
+                    "text": "Kabhi kitaabon se rishta gehra kiya,\nKabhi mushkilon se ladkar hausla zinda kiya.\nJo bhi haasil hua, apni koshish se hua,\nMaine apne sapnon ko mehnat se seencha."
+                },
+                {
+                    "id": 5,
+                    "title": "Woh Aakhri Din",
+                    "text": "Jis jagah roz jaana aadat hua karti thi,\nWahi jagah ek din yaad banne wali thi.\nSocha na tha itni jaldi juda hona padega,\nJis college se kahani shuru hui, use alvida kehna padega."
+                },
+                {
+                    "id": 6,
+                    "title": "Kuchh Seekh Kar Aaye",
+                    "text": "Sirf degree lekar nahi lautungi main,\nKuchh tajurbe bhi saath lekar chalungi main.\nKitabon ne ilm diya, logon ne sabak,\nIs daur se bahut kuchh seekh kar nikli hoon main."
+                },
+                {
+                    "id": 7,
+                    "title": "Woh Chhoti Achievements",
+                    "text": "Har chhoti jeet ek naya hausla ban gayi,\nHar koshish meri pehchaan ban gayi.\nJo kabhi sirf ek khwaab hua karta tha,\nWahi mehnat dheere-dheere meri shaan ban gayi."
+                },
+                {
+                    "id": 8,
+                    "title": "Waqt Badal Gaya",
+                    "text": "Kal tak jo raaste roz ke hua karte the,\nAaj wahi yaadon ke silsile hua karte hain.\nLog badle, jagah badli, din badal gaye,\nMagar kuchh pal ab bhi waise hi mehfooz hain."
+                },
+                {
+                    "id": 9,
+                    "title": "Ek Safar, Hazaar Yaadein",
+                    "text": "Na har din aasaan tha, na har pal haseen,\nKabhi uljhan thi, kabhi milti thi jeet nayi.\nPhir bhi woh daur kuchh alag hi tha,\nJahan seekhne ke saath zindagi bhi mili."
+                },
+                {
+                    "id": 10,
+                    "title": "Alvida Diploma",
+                    "text": "Alvida kehna aasaan nahi tha,\nWoh daur mere liye anjaan nahi tha.\nEk safar khatam hua toh doosra shuru hua,\nDiploma sirf padhai nahi, meri kahani ka ek haseen panna tha."
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "title": "B.Tech: Nayi Udaan",
+            "emoji": "🚀",
+            "subtitle": "BTech, new college, subjects, expectations, engineering dreams and coding.",
+            "author": "Assistant-drafted",
+            "shayari": [
+                {
+                    "id": 1,
+                    "title": "Naya Safar",
+                    "text": "Ek nayi kitaab ke panne khulne lage hain,\nKuchh naye khwaab phir se sajne lage hain.\nPeechhe chhoda hai ek khoobsurat daur,\nAb naye raaste mujhe bulaane lage hain."
+                },
+                {
+                    "id": 2,
+                    "title": "Engineering Ke Khwaab",
+                    "text": "Kandhon par khwaabon ka ek bojh nahi, ek zimmedari hai,\nAankhon mein manzil aur dil mein taiyaari hai.\nAb sirf degree haasil karna maksad nahi,\nMujhe apni soch se kuchh naya banana hai."
+                },
+                {
+                    "id": 3,
+                    "title": "Naye Log, Nayi Duniya",
+                    "text": "Naye chehre, naye naam aur naye sawaal hain,\nHar din ke saath kuchh naye khayaal hain.\nAbhi sab kuchh apna sa lagta nahi,\nMagar shayad isi ka naam naye safar ki shuruaat hai."
+                },
+                {
+                    "id": 4,
+                    "title": "Diploma Se B.Tech Tak",
+                    "text": "Ek daur ne mujhe chalna sikhaya,\nDoosre ne naye raaston se milaya.\nDiploma meri kahani ka ek hissa raha,\nB.Tech ne mujhe ek naya khwaab dikhaya."
+                },
+                {
+                    "id": 5,
+                    "title": "Khud Se Zyada Umeedein",
+                    "text": "Kabhi khud se hi bahut sawaal karti hoon,\nApni koshishon ka hisaab karti hoon.\nLogon ki umeedein apni jagah hain,\nMain apni raftaar se aage badhne ki baat karti hoon."
+                },
+                {
+                    "id": 6,
+                    "title": "Coding Ke Sapne",
+                    "text": "Lafzon se nahi, ab code se kahani likhni hai,\nSoch ko haqeeqat mein badalne ki nishani likhni hai.\nJo ideas abhi sirf zehan mein rehte hain,\nUnhe ek din apne projects mein zindagi deni hai."
+                },
+                {
+                    "id": 7,
+                    "title": "Mushkil Hai Magar Mumkin Hai",
+                    "text": "Kabhi subjects samajh nahi aate, kabhi waqt kam padta hai,\nKabhi khud par sawaalon ka silsila badhta hai.\nMagar har mushkil ek naya sabak de jaati hai,\nKoshish karne walon ke liye raah nikal aati hai."
+                },
+                {
+                    "id": 8,
+                    "title": "Ek Nayi Pehchaan",
+                    "text": "Abhi toh safar ki shuruaat hui hai,\nAbhi toh khud se mulaqat hui hai.\nKal kis mukaam par hongi, pata nahi,\nMagar ek nayi pehchaan banane ki baat hui hai."
+                },
+                {
+                    "id": 9,
+                    "title": "Expectations",
+                    "text": "Kuchh umeedein doosron ki, kuchh apne khwaab hain,\nKuchh sawaalon ke jawaab abhi bhi lajawab hain.\nHar roz khud ko samajhne ki koshish hai,\nKyunki is safar mein mere apne bhi kuchh hisaab hain."
+                },
+                {
+                    "id": 10,
+                    "title": "B.Tech Wali Main",
+                    "text": "Kal ki main se aaj ki main thodi alag hoon,\nKuchh seekh rahi hoon, kuchh sawaalon mein uljhi hoon.\nManzil abhi door hai, magar iraada wahi,\nMain apni kahani ke naye chapter mein khadi hoon."
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "title": "Bheed Mein Bhi Tanha",
+            "emoji": "🌌",
+            "subtitle": "Feeling alone among people and the private inner world.",
+            "author": "Assistant-drafted",
+            "shayari": [
+                {
+                    "id": 1,
+                    "title": "Mehfil Aur Main",
+                    "text": "Mehfil mein baithkar bhi khamosh rehti hoon,\nSabki baaton mein hokar bhi kahin aur rehti hoon.\nLog samajhte hain main sabke saath hoon,\nMagar aksar khud se hi mulaqat karti hoon."
+                },
+                {
+                    "id": 2,
+                    "title": "Bheed Ka Hissa",
+                    "text": "Chehron ki bheed mein ek chehra mera bhi hai,\nSabke paas koi kissa, ek kissa mera bhi hai.\nSab apni duniya mein mashgool nazar aate hain,\nMere andar bhi ek jahaan basa hua hai."
+                },
+                {
+                    "id": 3,
+                    "title": "Samajhne Wala Koi",
+                    "text": "Baatein karne wale toh bahut mil jaate hain,\nMagar khamoshi samajhne wale kam nazar aate hain.\nHar muskurahat ke peeche sawaal nahi hota,\nKabhi bas dil ke ehsaas samajhne wale chahiye hote hain."
+                },
+                {
+                    "id": 4,
+                    "title": "Apni Hi Duniya",
+                    "text": "Sabke beech rehkar bhi khud mein simat jaati hoon,\nKuchh ankahe khayaalon mein kho jaati hoon.\nDuniya apni raftaar se chalti rehti hai,\nMain apne andar ke safar par nikal jaati hoon."
+                },
+                {
+                    "id": 5,
+                    "title": "Hansi Ke Peechhe",
+                    "text": "Hansi mein har baat bayaan nahi hoti,\nHar khamoshi kisi pareshaani ki nishaani nahi hoti.\nKabhi insaan bas apne khayaalon mein hota hai,\nHar chehre ki kahani aasaan nahi hoti."
+                },
+                {
+                    "id": 6,
+                    "title": "Beawaaz Guftagu",
+                    "text": "Kuchh baatein hain jo keh nahi paati,\nKuchh mehsoosaat hain jo likh nahi paati.\nLog poochhte hain kya chal raha hai zehan mein,\nKaise bataun, khud se hi guftagu khatam nahi hoti."
+                },
+                {
+                    "id": 7,
+                    "title": "Ek Alag Sukoon",
+                    "text": "Kabhi shor se door chale jaana achha lagta hai,\nKhud ke saath kuchh waqt bitana achha lagta hai.\nHar pal kisi mehfil ka hissa banna zaroori nahi,\nKabhi apni khamoshi mein rehna bhi achha lagta hai."
+                },
+                {
+                    "id": 8,
+                    "title": "Anjaan Ehsaas",
+                    "text": "Na kisi se shikwa, na kisi se sawaal hai,\nBas kabhi-kabhi dil mein ajeeb sa khayaal hai.\nSab paas hokar bhi door se lagte hain,\nShayad har insaan ki apni ek duniya hai."
+                },
+                {
+                    "id": 9,
+                    "title": "Main Aur Meri Khamoshi",
+                    "text": "Meri khamoshi se meri kahani mat likhna,\nMere chehre se mere jazbaat mat padhna.\nKuchh ehsaas sirf mehsoos kiye jaate hain,\nHar baat ko alfaazon mein bayaan nahi karna."
+                },
+                {
+                    "id": 10,
+                    "title": "Bheed Se Pare",
+                    "text": "Mujhe har mehfil mein apna hona zaroori nahi,\nHar kisi ke liye khud ko badalna zaroori nahi.\nKabhi apne saath chalna bhi kaafi hota hai,\nHar raaste par kisi ka saath hona zaroori nahi."
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "title": "Khuda Se Guftagu",
+            "emoji": "🤲",
+            "subtitle": "Conversations with God, prayer, gratitude and faith.",
+            "author": "Assistant-drafted",
+            "shayari": [
+                {
+                    "id": 1,
+                    "title": "Mere Khuda",
+                    "text": "Aye Khuda, tujhse kuchh kehna chahti hoon,\nApne dil ka har panna kholna chahti hoon.\nDuniya ko samjhaane mein umr guzar jaati hai,\nTere saamne bas khud ko rakhna chahti hoon."
+                },
+                {
+                    "id": 2,
+                    "title": "Kuchh Sawaal",
+                    "text": "Kabhi tujhse sawaal karti hoon, kabhi shukr ada,\nKabhi khamoshi mein maang leti hoon apni har dua.\nTeri hikmat ko samajhna mere bas mein nahi,\nBas tere faislon par rahe mera bharosa sada."
+                },
+                {
+                    "id": 3,
+                    "title": "Meri Dua",
+                    "text": "Meri duaon mein sirf manzilein nahi hoti,\nKuchh khwaahishein hain jo lafzon mein nahi hoti.\nAye mere Khuda, mere iraadon ko nek rakhna,\nMeri kamyaabi mein kisi ki baddua nahi hoti."
+                },
+                {
+                    "id": 4,
+                    "title": "Jab Main Khamosh Hoti Hoon",
+                    "text": "Jab alfaaz mera saath chhod jaate hain,\nJab khayaal dil mein hi reh jaate hain,\nTab tere saamne khamosh khadi rehti hoon,\nKuchh ehsaas bina kahe bhi dua ban jaate hain."
+                },
+                {
+                    "id": 5,
+                    "title": "Tera Karam",
+                    "text": "Jo mila hai, woh tera karam samajhti hoon,\nJo nahi mila, usmein bhi hikmat dhoondhti hoon.\nHar khwaab poora ho, ye zaroori toh nahi,\nTere diye hue har din par shukr karti hoon."
+                },
+                {
+                    "id": 6,
+                    "title": "Ek Guzarish",
+                    "text": "Aye mere Rab, meri raahon ko aasaan na sahi,\nMagar mere kadmon ko bhatakne na dena.\nManzil mile toh shukr karna sikhaana,\nAur intezaar mile toh sabr karna sikhaana."
+                },
+                {
+                    "id": 7,
+                    "title": "Tere Hawale",
+                    "text": "Kuchh faisle waqt par chhod diye maine,\nKuchh khwaab tere hawale kar diye maine.\nAb har pal ka hisaab nahi maangti,\nBas apni koshishon ko teri raza mein rakh diya maine."
+                },
+                {
+                    "id": 8,
+                    "title": "Sajde Ki Khamoshi",
+                    "text": "Sajde mein lafzon ki zaroorat nahi hoti,\nHar dua awaaz ki mohtaaj nahi hoti.\nKabhi dil ka jhuk jaana hi kaafi hota hai,\nHar baat ki tafseel bayaan nahi hoti."
+                },
+                {
+                    "id": 9,
+                    "title": "Mujhe Behtar Bana",
+                    "text": "Aye Allah, mujhe sirf bulandi nahi,\nBulandi ke saath achha kirdaar bhi dena.\nIlm mile toh usmein samajh bhi dena,\nAur kamyaabi mile toh shukr ka hunar bhi dena."
+                },
+                {
+                    "id": 10,
+                    "title": "Aakhri Guftagu Nahi",
+                    "text": "Tujhse baatein karne ka silsila jaari rahe,\nMere dil mein tera zikr har baari rahe.\nDuniya ke safar mein chahe kitne mod aayein,\nMeri duaon mein tera dar hamesha baaki rahe."
+                }
+            ]
+        },
+        {
+            "id": 8,
+            "title": "Khamosh Jazbaat",
+            "emoji": "🖤",
+            "subtitle": "Unspoken feelings and silence.",
+            "author": "Assistant-drafted",
+            "shayari": [
+                {
+                    "id": 1,
+                    "title": "Lafzon Se Pare",
+                    "text": "Kuchh ehsaas alfaazon mein dhal nahi paate,\nKuchh sawaal hothon tak aa nahi paate.\nDil mein toh ek poori dastaan hoti hai,\nMagar har kisse sabko sunaaye nahi jaate."
+                },
+                {
+                    "id": 2,
+                    "title": "Khamosh Kitaab",
+                    "text": "Mere andar ek kitaab si khuli rehti hai,\nHar panne par koi baat likhi rehti hai.\nLog sirf khaali safhe dekh kar guzar jaate hain,\nUnhe kya pata, har khamoshi mein ek kahani rehti hai."
+                },
+                {
+                    "id": 3,
+                    "title": "Adhoore Alfaaz",
+                    "text": "Kuchh baatein likhkar mita di maine,\nKuchh yaadein khud mein chhupa li maine.\nJo kehna tha woh keh na saki,\nAur jo keh diya, uski wajah bhi bhula di maine."
+                },
+                {
+                    "id": 4,
+                    "title": "Dil Ki Zubaan",
+                    "text": "Dil ki zubaan har koi samajh nahi sakta,\nHar khamosh chehra raaz keh nahi sakta.\nKuchh jazbaat sirf apne hote hain,\nJinhe duniya ke saamne rakha nahi ja sakta."
+                },
+                {
+                    "id": 5,
+                    "title": "Andar Ka Shor",
+                    "text": "Chehre par sukoon, zehan mein sawaal rehte hain,\nKuchh khayaal har waqt mere saath rehte hain.\nDuniya ko lagta hai sab theek hai,\nMagar andar kitne mausam badalte rehte hain."
+                },
+                {
+                    "id": 6,
+                    "title": "Jo Keh Na Saki",
+                    "text": "Jo keh na saki, woh kagaz par utaar diya,\nDil mein chhupe har ehsaas ko alfaaz de diya.\nAb zaroorat nahi kisi jawaab ki,\nMaine apni khamoshi ko hi kitaab bana diya."
+                },
+                {
+                    "id": 7,
+                    "title": "Bina Awaaz Ke",
+                    "text": "Har baat ka shor machana zaroori nahi,\nHar ehsaas ka izhaar karna zaroori nahi.\nKuchh cheezein khamoshi mein bhi khoobsurat hain,\nHar kahani ka anjaam batana zaroori nahi."
+                },
+                {
+                    "id": 8,
+                    "title": "Mere Andar Ka Mausam",
+                    "text": "Kabhi khayaalon mein baarish si hoti hai,\nKabhi yaadon ki dhoop bhi hoti hai.\nMere andar ka mausam badalta rehta hai,\nMagar chehre par ek hi muskurahat hoti hai."
+                },
+                {
+                    "id": 9,
+                    "title": "Ek Unsuna Ehsaas",
+                    "text": "Na jaane kitne ehsaas dil mein reh gaye,\nKuchh apne the, kuchh khwaab ban kar beh gaye.\nMain unhe alfaazon mein dhoondhti reh gayi,\nAur woh khamoshi ke saath kahin reh gaye."
+                },
+                {
+                    "id": 10,
+                    "title": "Khamoshi Ka Matlab",
+                    "text": "Meri khamoshi ko khaali panna mat samajhna,\nMere ruk jaane ko haar ka afsana mat samajhna.\nKabhi-kabhi lafz bhi aaraam maangte hain,\nHar chup rehne wale ko anjaana mat samajhna."
+                }
+            ]
+        },
+        {
+            "id": 9,
+            "title": "Ishq-e-Khuda",
+            "emoji": "🤍",
+            "subtitle": "Love of God, spiritual peace, faith and gratitude.",
+            "author": "Assistant-drafted",
+            "shayari": [
+                {
+                    "id": 1,
+                    "title": "Mera Ishq",
+                    "text": "Na kisi inaam ki khwahish, na kisi sila ki talab,\nMere dil mein bas tere zikr ki rahe talab.\nDuniya ke har rishte ki apni ek jagah hai,\nMagar mere Rab, tujhse mohabbat sabse alag hai."
+                },
+                {
+                    "id": 2,
+                    "title": "Tera Zikr",
+                    "text": "Tera zikr aaye toh dil ko sukoon milta hai,\nJaise bhatke hue raahi ko koi junoon milta hai.\nMain lafzon mein kya bayaan karun apni aqeedat,\nTere naam se hi mere dil ko sukoon milta hai."
+                },
+                {
+                    "id": 3,
+                    "title": "Rooh Ka Rishta",
+                    "text": "Ye rishta kisi dikhave ka mohtaaj nahi,\nIs mohabbat ko kisi gawaah ki talaash nahi.\nTu jaanta hai mere dil ka har ek haal,\nMeri rooh ko tujhse behtar koi pehchaan nahi."
+                },
+                {
+                    "id": 4,
+                    "title": "Sajde Ka Sukoon",
+                    "text": "Duniya ke shor se jab dil thak jaata hai,\nTera sajda ek naya sukoon de jaata hai.\nNa koi shikayat, na koi lambi guftagu,\nBas tera naam dil ko sambhaal jaata hai."
+                },
+                {
+                    "id": 5,
+                    "title": "Teri Rehmat",
+                    "text": "Meri galtiyon se bada tera karam hai,\nMeri kamiyon par bhi teri rehmat hai.\nMain kitni bhi door kyun na ho jaun,\nTeri taraf lautne ka raasta hamesha khula hai."
+                },
+                {
+                    "id": 6,
+                    "title": "Mohabbat Ka Matlab",
+                    "text": "Mohabbat sirf paane ka naam nahi hoti,\nHar chahat kisi khwahish ki mohtaaj nahi hoti.\nTere liye dil mein jo aqeedat hai,\nWoh kisi duniyaavi alfaaz ki mohtaaj nahi hoti."
+                },
+                {
+                    "id": 7,
+                    "title": "Mere Rab Ke Naam",
+                    "text": "Meri subah mein tera shukr shaamil rahe,\nMeri shaam mein tera zikr shaamil rahe.\nMain jahan bhi rahun, jis haal mein rahun,\nMere dil mein teri mohabbat qayam rahe."
+                },
+                {
+                    "id": 8,
+                    "title": "Teri Hikmat",
+                    "text": "Har baat ka jawaab mil jaaye zaroori nahi,\nHar khwahish ka poora ho jaana zaroori nahi.\nTeri hikmat par bharosa rakhti hoon,\nMere Rab, teri marzi se behtar koi raah nahi."
+                },
+                {
+                    "id": 9,
+                    "title": "Tujhse Hi Umeed",
+                    "text": "Jab duniya ke jawaab samajh na aayein,\nTere saamne dil ke sawaal aa jaayein.\nMujhe har mushkil ka raasta dikha dena,\nMere Rab, mere dil mein apna yakeen zinda rakhna."
+                },
+                {
+                    "id": 10,
+                    "title": "Ishq Jo Baaki Rahe",
+                    "text": "Waqt badle, mausam badlein, duniya badal jaaye,\nMere dil ka tera zikr kabhi na dhal paaye.\nMeri har kahani ka ek khoobsurat pehlu rahe,\nMere Rab, tere liye mohabbat hamesha baaki rahe."
+                }
+            ]
+        },
+        {
+            "id": 10,
+            "title": "Tanhai Ke Alfaaz",
+            "emoji": "🥀",
+            "subtitle": "Night, diary, solitude and memories.",
+            "author": "Assistant-drafted",
+            "shayari": [
+                {
+                    "id": 1,
+                    "title": "Raat Aur Main",
+                    "text": "Raat ki khamoshi mein kuchh likhne baith jaati hoon,\nDin bhar ke khayaalon ko kagaz par sajaati hoon.\nNa jaane kyun raat apni si lagti hai,\nShayad isi waqt main khud ko samajh paati hoon."
+                },
+                {
+                    "id": 2,
+                    "title": "Chaand Se Guftagu",
+                    "text": "Aaj phir chaand ko der tak dekha maine,\nApne khayaalon ka ek jahaan likha maine.\nWoh khamosh raha, main bhi kuchh keh na saki,\nPhir bhi jaane kitni baatein kar li maine."
+                },
+                {
+                    "id": 3,
+                    "title": "Diary Ke Panne",
+                    "text": "Meri diary ke panne mera haal jaante hain,\nWoh lafz jo log nahi, sirf mere khayaal jaante hain.\nKabhi muskurahat, kabhi sawaal likhe hain,\nMere guzre hue har din ka hisaab jaante hain."
+                },
+                {
+                    "id": 4,
+                    "title": "Khud Ke Saath",
+                    "text": "Ab khud ke saath waqt bitana seekh rahi hoon,\nApne khayaalon ko samajhna seekh rahi hoon.\nHar khaali pal ko udaasi ka naam nahi deti,\nTanhai mein bhi khud ko paana seekh rahi hoon."
+                },
+                {
+                    "id": 5,
+                    "title": "Kuchh Beete Lamhe",
+                    "text": "Kuchh lamhe waqt ke saath guzar toh gaye,\nMagar unke nishaan dil mein thahar toh gaye.\nKabhi yaad aate hain toh muskura deti hoon,\nKuchh kisse bina kahe apne ban toh gaye."
+                },
+                {
+                    "id": 6,
+                    "title": "Khidki Ke Paar",
+                    "text": "Khidki ke paar ek alag jahaan dikhta hai,\nAndar mere khayaalon ka karwaan chalta hai.\nDuniya apni manzil ki taraf badhti rehti hai,\nAur mera dil kuchh purane lamhe padhta hai."
+                },
+                {
+                    "id": 7,
+                    "title": "Beete Hue Pal",
+                    "text": "Na jaane kyun kuchh shaamein yaad aati hain,\nKuchh purani baatein dil ko chhoo jaati hain.\nWaqt toh kab ka aage nikal chuka hai,\nMagar yaadein kabhi-kabhi wahi rok jaati hain."
+                },
+                {
+                    "id": 8,
+                    "title": "Ek Khaali Safha",
+                    "text": "Ek khaali safha lekar baithi thi main,\nSocha aaj apne dil ki baat likhungi main.\nQalam toh chal pada kuchh der ke liye,\nMagar samajh na aaya kahan se shuru karungi main."
+                },
+                {
+                    "id": 9,
+                    "title": "Tanhai Ka Hunar",
+                    "text": "Har pal kisi ka saath zaroori nahi hota,\nHar khaamosh lamha adhoora nahi hota.\nKuchh waqt apne naam bhi kar lena chahiye,\nKhud ko jaanne ka koi doosra raasta nahi hota."
+                },
+                {
+                    "id": 10,
+                    "title": "Raat Ka Aakhri Panna",
+                    "text": "Raat dhalti hai toh khayaal bhi simat jaate hain,\nKuchh adhure alfaaz diary mein reh jaate hain.\nSubah phir ek nayi kahani shuru hogi,\nAur raat ke ye panne yaad ban jaate hain."
+                }
+            ]
+        },
+        {
+            "id": 11,
+            "title": "Khwaab Aur Umeedein",
+            "emoji": "🌠",
+            "subtitle": "Dreams, destiny and hope.",
+            "author": "Assistant-drafted",
+            "shayari": [
+                {
+                    "id": 1,
+                    "title": "Mere Khwaab",
+                    "text": "Kuchh khwaab aankhon mein saja rakhe hain,\nKuchh armaan dil mein chhupa rakhe hain.\nAbhi duniya ko kya bataun apni manzil,\nMaine toh khud se bhi kuchh waade kar rakhe hain."
+                },
+                {
+                    "id": 2,
+                    "title": "Aane Wala Kal",
+                    "text": "Aane wale kal se kuchh umeedein hain,\nKuchh adhure khwaabon ki taabeerein hain.\nAaj chahe tasveer dhundhli si nazar aaye,\nMere iraadon mein abhi bhi roshni hai."
+                },
+                {
+                    "id": 3,
+                    "title": "Ek Chhoti Si Khwahish",
+                    "text": "Ek chhoti si khwahish hai apne naam ki,\nEk manzil hai apne kisi mukaam ki.\nJahan pahunchkar khud se keh sakun,\nYe kahani thi meri mehnat aur mere armaan ki."
+                },
+                {
+                    "id": 4,
+                    "title": "Sapnon Ka Aasmaan",
+                    "text": "Mere khwaabon ka aasmaan bahut bada hai,\nHar sitare se mera ek waasta juda hai.\nMain ek manzil par rukne wali nahi,\nMere safar mein abhi bahut kuchh likha pada hai."
+                },
+                {
+                    "id": 5,
+                    "title": "Umeed Zinda Hai",
+                    "text": "Kabhi raaste badalte hain, kabhi iraade,\nKabhi waqt deta hai naye-naye waade.\nMagar ek umeed dil mein rehti hai,\nKi kal aaj se behtar hoga, chahe kitne hon faasle."
+                },
+                {
+                    "id": 6,
+                    "title": "Jo Socha Hai",
+                    "text": "Jo socha hai, use sach karna hai,\nApne khwaabon ke naam ek safar karna hai.\nSirf sochkar khush nahi hona mujhe,\nApni mehnat se ek naya kal likhna hai."
+                },
+                {
+                    "id": 7,
+                    "title": "Khwaabon Ki Keemat",
+                    "text": "Khwaab dekhna aasaan zaroor hota hai,\nMagar unka safar imtihaan hota hai.\nJo har din apni koshish se judta rahe,\nUske liye har tajurba ek inaam hota hai."
+                },
+                {
+                    "id": 8,
+                    "title": "Meri Manzil",
+                    "text": "Meri manzil ka pata abhi raaston mein hai,\nMere jawaab abhi kuchh sawaalon mein hain.\nMain waqt se pehle pahunchna nahi chahti,\nMere khwaab meri apni taiyaariyon mein hain."
+                },
+                {
+                    "id": 9,
+                    "title": "Kal Ki Main",
+                    "text": "Ek din apne kal se milna hai mujhe,\nApni aaj ki mehnat ka sila dekhna hai mujhe.\nWoh kitni door aa chuki hogi, sochti hoon,\nJis ladki ko aaj apne khwaabon par yakeen hai."
+                },
+                {
+                    "id": 10,
+                    "title": "Umeed Ka Safar",
+                    "text": "Na har khwaab ki taqdeer likhi hoti hai,\nNa har manzil ki tasveer bani hoti hai.\nMagar jo umeed ka daaman thaame rakhe,\nUski kahani mein ek nayi subah zaroor hoti hai."
+                }
+            ]
+        },
+        {
+            "id": 12,
+            "title": "Zindagi Ke Falsafe",
+            "emoji": "🍂",
+            "subtitle": "Life lessons, time and experiences.",
+            "author": "Assistant-drafted",
+            "shayari": [
+                {
+                    "id": 1,
+                    "title": "Waqt Ka Mizaaj",
+                    "text": "Waqt kabhi ek jaisa rehta nahi,\nHar mausam ka rang ek jaisa hota nahi.\nJo aaj samajh nahi aata zindagi mein,\nUska matlab kal samajh aa jaata hai kahin."
+                },
+                {
+                    "id": 2,
+                    "title": "Zindagi Ek Kitaab",
+                    "text": "Zindagi ek kitaab hai, har din naya panna hai,\nKahin sawaal likhe hain, kahin jawaab dhoondhna hai.\nKuchh panne khushi se bhar jaate hain,\nKuchh se humein jeene ka hunar seekhna hai."
+                },
+                {
+                    "id": 3,
+                    "title": "Log Aur Tajurbe",
+                    "text": "Har milne wala hamesha saath nahi hota,\nHar achha chehra dil ke paas nahi hota.\nKuchh log yaadein bankar reh jaate hain,\nAur kuchh tajurbe umr bhar ka sabak ban jaate hain."
+                },
+                {
+                    "id": 4,
+                    "title": "Waqt Ki Seekh",
+                    "text": "Waqt ne dheere-dheere ye samjhaya hai,\nHar sawaal ka jawaab nahi bataya hai.\nKuchh baaton ko waqt par chhod dena,\nYe bhi zindagi ne ek sabak sikhaya hai."
+                },
+                {
+                    "id": 5,
+                    "title": "Apni Raftaar",
+                    "text": "Har kisi ki manzil ka waqt alag hota hai,\nHar kisi ke safar ka rang alag hota hai.\nDoosron se apni kahani mat tolna,\nHar phool ke khilne ka mausam alag hota hai."
+                },
+                {
+                    "id": 6,
+                    "title": "Badalte Rishte",
+                    "text": "Waqt ke saath rishte bhi badal jaate hain,\nKuchh apne hokar bhi anjaan ho jaate hain.\nZindagi bas itna samjha deti hai,\nHar mulaqat ko umr bhar ka naam nahi diya jaata hai."
+                },
+                {
+                    "id": 7,
+                    "title": "Galtiyon Ka Sabak",
+                    "text": "Galtiyan bhi kabhi-kabhi ustad ban jaati hain,\nThokarein chalne ka andaaz sikha jaati hain.\nJo apni bhool se seekhna jaan le,\nUski mushkilein bhi raah dikha jaati hain."
+                },
+                {
+                    "id": 8,
+                    "title": "Sabr Ka Matlab",
+                    "text": "Sabr ka matlab bas intezaar karna nahi,\nHar mushkil mein khud se inkaar karna nahi.\nKabhi waqt ko apna kaam karne dena,\nHar jawaab ke liye beqaraar hona nahi."
+                },
+                {
+                    "id": 9,
+                    "title": "Zindagi Ka Safar",
+                    "text": "Na har mod par manzil mila karti hai,\nNa har khwahish mukammal hua karti hai.\nKabhi safar hi sabse badi daulat hota hai,\nJahan har raah ek nayi seekh diya karti hai."
+                },
+                {
+                    "id": 10,
+                    "title": "Ek Sabak",
+                    "text": "Jo beet gaya, use kahani rehne do,\nJo mil gaya, use nishani rehne do.\nZindagi har roz kuchh naya sikhaati hai,\nHar tajurbe ko apni zubaani rehne do."
+                }
+            ]
+        },
+        {
+            "id": 13,
+            "title": "Mera Aks",
+            "emoji": "🪞",
+            "subtitle": "Inner reflection and self-discovery.",
+            "author": "Assistant-drafted",
+            "shayari": [
+                {
+                    "id": 1,
+                    "title": "Aaine Ke Saamne",
+                    "text": "Aaine mein roz ek chehra nazar aata hai,\nMagar uske peeche ek jahaan chhup jaata hai.\nChehre ko dekhkar sab pehchaan lete hain,\nMera aks toh meri soch mein nazar aata hai."
+                },
+                {
+                    "id": 2,
+                    "title": "Mere Andar Main",
+                    "text": "Mere andar ek aur duniya rehti hai,\nJahan meri har soch apni jagah kehti hai.\nBahar se jo dikhti hoon, bas utni nahi,\nMere andar ek kahani aur bhi rehti hai."
+                },
+                {
+                    "id": 3,
+                    "title": "Adhoora Aks",
+                    "text": "Na poori tarah samajh paayi hoon khud ko,\nNa poori tarah badal paayi hoon khud ko.\nHar din ek naya pehlu saamne aata hai,\nShayad abhi aur jaan-na baaki hai khud ko."
+                },
+                {
+                    "id": 4,
+                    "title": "Meri Tasveer",
+                    "text": "Meri tasveer sirf chehre se nahi banti,\nMeri pehchaan sirf naam se nahi banti.\nMere faisle, mere iraade aur meri soch,\nIn sabse milkar meri tasveer hai banti."
+                },
+                {
+                    "id": 5,
+                    "title": "Khud Ka Sach",
+                    "text": "Duniya ke saamne kai roop bana leti hoon,\nKabhi apni baaton ko bhi chhupa leti hoon.\nMagar jab khud se nazrein milti hain,\nMain apne sach se mulaqat kar leti hoon."
+                },
+                {
+                    "id": 6,
+                    "title": "Main Badal Rahi Hoon",
+                    "text": "Kal jaisi thi, aaj waisi nahi hoon,\nKuchh seekh kar, kuchh samajh kar khadi hoon.\nBadalna meri kahani ka hissa hai,\nMain khud ko har din naye sire se likh rahi hoon."
+                },
+                {
+                    "id": 7,
+                    "title": "Mere Sawal",
+                    "text": "Mujhse mere sawaal kabhi khatam nahi hote,\nKuchh jawaab milte hain, kuchh kam nahi hote.\nJitna khud ko jaanne ki koshish karti hoon,\nUtne hi naye pehlu saamne aate hain."
+                },
+                {
+                    "id": 8,
+                    "title": "Khud Ki Nazar Mein",
+                    "text": "Mujhe duniya ki nazron se nahi naapna,\nMujhe khud ki nazron mein apna maqam rakhna.\nJeet ka matlab sirf taaliyan nahi hota,\nKabhi khud se kiya waada nibhana bhi jeet hota hai."
+                },
+                {
+                    "id": 9,
+                    "title": "Mera Asli Aks",
+                    "text": "Na main har sawaal ka jawaab hoon,\nNa har kahani ka mukammal khwaab hoon.\nMain apni kamiyon aur khoobiyon ke saath,\nEk safar hoon, koi taiyaar kitaab nahi."
+                },
+                {
+                    "id": 10,
+                    "title": "Khud Se Mulaqat",
+                    "text": "Ek din khud se poori mulaqat karungi,\nApne har sawaal par khulkar baat karungi.\nJo pehlu abhi tak anjaane hain mujhse,\nUnhe bhi apni pehchaan ka hissa banaungi."
+                }
+            ]
+        },
+        {
+            "id": 14,
+            "title": "Sukoon-e-Dil",
+            "emoji": "🕊️",
+            "subtitle": "Inner peace, gratitude and simple joys.",
+            "author": "Assistant-drafted",
+            "shayari": [
+                {
+                    "id": 1,
+                    "title": "Sukoon Ki Talaash",
+                    "text": "Na har khushi ko shor ki zaroorat hai,\nNa har pal ko kisi aur ki zaroorat hai.\nKabhi khamoshi mein baith kar dekho,\nDil ko bas thode sukoon ki zaroorat hai."
+                },
+                {
+                    "id": 2,
+                    "title": "Chhoti Si Khushi",
+                    "text": "Kabhi chai ki chuski mein sukoon milta hai,\nKabhi baarish ki boondon mein junoon milta hai.\nBadi khushiyon ke intezaar mein mat rehna,\nKabhi chhoti baaton mein bhi jahaan milta hai."
+                },
+                {
+                    "id": 3,
+                    "title": "Khud Ko Waqt Dena",
+                    "text": "Kabhi duniya se nazrein hata kar dekho,\nApne dil ka haal bhi samajh kar dekho.\nSabke liye waqt nikaalte ho roz,\nKabhi khud ke saath bhi kuchh pal guzaar kar dekho."
+                },
+                {
+                    "id": 4,
+                    "title": "Shukr Ka Ehsaas",
+                    "text": "Jo mila hai, uski qadr karna seekho,\nHar subah ko ek nayi rehmat samajhna seekho.\nZindagi sirf kamiyaan nahi ginwati,\nJo paas hai, usmein khushi dhoondhna seekho."
+                },
+                {
+                    "id": 5,
+                    "title": "Khamoshi Ka Sukoon",
+                    "text": "Har baat kehna zaroori toh nahi,\nHar ehsaas ko lafzon mein dhalna zaroori toh nahi.\nKabhi khamoshi bhi marham ban jaati hai,\nHar dard ka duniya ko pata chalna zaroori toh nahi."
+                },
+                {
+                    "id": 6,
+                    "title": "Ek Aaraam Bhari Shaam",
+                    "text": "Dhalti shaam aur halki si hawa ho,\nHaathon mein kitaab, dil mein dua ho.\nNa kal ki fikr, na guzre kal ka bojh,\nBas is pal mein jeene ki wajah ho."
+                },
+                {
+                    "id": 7,
+                    "title": "Dil Ka Aangan",
+                    "text": "Dil ke aangan mein umeed sajaaye rakhna,\nChhoti khushiyon ko paas bulaaye rakhna.\nDuniya chahe kitni bhi masroof rahe,\nApne liye thodi jagah banaaye rakhna."
+                },
+                {
+                    "id": 8,
+                    "title": "Sukoon Ki Dua",
+                    "text": "Ya Rab, dil ko itna sukoon ata kar,\nHar haal mein tera shukr ada karne ka hunar ata kar.\nJo mere haq mein behtar ho, wahi naseeb ho,\nMere dil ko apni rehmat ke qareeb kar."
+                },
+                {
+                    "id": 9,
+                    "title": "Be-fikr Lamhe",
+                    "text": "Kuchh pal aise bhi naseeb hone chahiye,\nJahan na sawaal hon, na jawaab hone chahiye.\nBas dil halka ho aur saansein pur-sukoon,\nAise lamhe bhi zindagi mein hone chahiye."
+                },
+                {
+                    "id": 10,
+                    "title": "Sukoon Khud Mein Hai",
+                    "text": "Bahut dhoonda sukoon ko duniya ke mele mein,\nKabhi rishton mein, kabhi khwaabon ke rele mein.\nPhir dheere se ek baat samajh aayi,\nSukoon chhupa hai khud ko apnane ke silsile mein."
+                }
+            ]
+        },
+        {
+            "id": 15,
+            "title": "Yaadon Ka Safar",
+            "emoji": "📜",
+            "subtitle": "Memories, friendship, classroom and past moments.",
+            "author": "Assistant-drafted",
+            "shayari": [
+                {
+                    "id": 1,
+                    "title": "Guzra Hua Kal",
+                    "text": "Kuchh din kitaabon mein nahi milte,\nKuchh pal dobara kabhi nahi khilte.\nWaqt toh guzar jaata hai khamoshi se,\nMagar uske kisse dil se nahi nikalte."
+                },
+                {
+                    "id": 2,
+                    "title": "Purane Dost",
+                    "text": "Woh befikr si baatein, woh hansi ke fasaane,\nWoh chhoti si duniya aur apne zamaane.\nAaj sab apni raahon par chal diye hain,\nMagar yaadon mein ab bhi hain woh puraane."
+                },
+                {
+                    "id": 3,
+                    "title": "Classroom Ki Yaadein",
+                    "text": "Woh kitaabon ke panne, woh class ka shor,\nKabhi lecture ka intezaar, kabhi chhutti ki dor.\nUs waqt aam se lagte the jo pal,\nAaj yaadon mein lagte hain anmol."
+                },
+                {
+                    "id": 4,
+                    "title": "Woh Aakhri Din",
+                    "text": "Ek din achanak safar khatam ho gaya,\nJo roz milta tha, woh milna kam ho gaya.\nTasveeron mein toh sab saath hain aaj bhi,\nBas pehle jaisa woh waqt kahin kho gaya."
+                },
+                {
+                    "id": 5,
+                    "title": "Yaadon Ki Khushboo",
+                    "text": "Kuchh yaadein khushboo ki tarah reh jaati hain,\nGuzre lamhon se chupke se milwa jaati hain.\nJab bhi tanha baithun main kabhi,\nWoh purani baatein chehre par muskaan laati hain."
+                },
+                {
+                    "id": 6,
+                    "title": "Ek Daur Tha",
+                    "text": "Ek daur tha jab fikrein kam hua karti thi,\nChhoti si baat par mehfil saja karti thi.\nNa pata tha waqt itni jaldi badlega,\nJab har mulaqat ek yaad ban jaayegi."
+                },
+                {
+                    "id": 7,
+                    "title": "Adhoori Mulaqatein",
+                    "text": "Kuchh mulaqatein mukammal na ho saki,\nKuchh baatein kabhi dil se nikal na saki.\nWaqt ne sabko alag raaste de diye,\nMagar kuchh yaadein kabhi juda na ho saki."
+                },
+                {
+                    "id": 8,
+                    "title": "Beete Hue Pal",
+                    "text": "Na woh din lautenge, na woh shaam aayegi,\nNa pehle jaisi har mehfil saj paayegi.\nMagar dil ke kisi kone mein hamesha,\nUn lamhon ki ek duniya basi reh jaayegi."
+                },
+                {
+                    "id": 9,
+                    "title": "Tasveeron Mein Zindagi",
+                    "text": "Tasveeron mein waqt thehra hua lagta hai,\nHar chehra apna sa dikhta hai.\nEk chhoti si tasveer dekh kar kabhi,\nPoora guzra hua daur yaad aa jaata hai."
+                },
+                {
+                    "id": 10,
+                    "title": "Safar Jaari Hai",
+                    "text": "Kuchh yaadein saath lekar aage badhna hai,\nKuchh naye kisse abhi aur likhna hai.\nJo beet gaya, woh meri kahani ka hissa hai,\nAb zindagi ka naya safar bhi jeena hai."
+                }
+            ]
+        }
+    ]
+}
