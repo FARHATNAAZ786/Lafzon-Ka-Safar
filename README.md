@@ -43,3 +43,4 @@ B.Tech Computer Science & Engineering
 **Edition:** Rose Pink + Lavender
 
 ## 🌷 A Glimpse of Lafzon Ka Safar
+Some screenshots of the project have been posted here for an Overview.
